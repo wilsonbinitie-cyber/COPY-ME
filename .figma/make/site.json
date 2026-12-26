@@ -1,0 +1,10 @@
+{
+  "description": "Create AI characters, voices, and environments, then use them in live performances or videos with an all-in-one creative studio.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

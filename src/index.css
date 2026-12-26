@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --color-panel: #0d0d11;
+  --color-line: #26262e;
+  --color-muted: #a7a7b3;
+  --color-lilac: #d8bbff;
+  --background-image-spectrum: linear-gradient(100deg,#ff5275 0%,#ff9968 17%,#ffd58c 31%,#a9ecad 47%,#7adfed 61%,#9aa7ff 76%,#dd9cfa 91%,#ff9ad9 100%);
+  --animate-reveal: reveal 480ms ease-out both;
+  --animate-sweep: sweep 1s ease-out both;
+  --animate-perform: perform 6s ease-in-out infinite alternate;
+  @keyframes reveal { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes sweep { from { background-position: 100% 50%; transform: scale(.92); opacity: 0; } 45% { opacity: 1; } to { background-position: 0% 50%; transform: scale(1); opacity: 1; } }
+  @keyframes perform { to { transform: scale(1.07) translateY(1%); } }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: #000;
+    color: #fafafa;
+    color-scheme: dark;
+  }
+  button:not(:disabled), summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

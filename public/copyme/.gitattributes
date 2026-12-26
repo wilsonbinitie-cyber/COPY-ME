@@ -1,0 +1,2 @@
+# Store these web images directly so standard Git imports include them.
+*.webp -filter -diff -merge -text
